@@ -68,7 +68,6 @@ def layout(lang, path, title, desc, body, home=False):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title}</title>
 <meta name="description" content="{desc}">
-<meta name="apple-itunes-app" content="app-id=6824285939">
 <meta name="theme-color" content="#f7f0e2">
 <link rel="canonical" href="{canon}">
 <link rel="alternate" hreflang="de" href="{alt_de}">
